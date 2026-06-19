@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "author": "Sanjeev K",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-v1", "id": "esp" },
+    { "type": "wokwi-soil-moisture-sensor", "id": "soil" },
+    { "type": "wokwi-relay-module", "id": "relay" },
+    { "type": "wokwi-water-pump", "id": "pump" }
+  ],
+  "connections": [
+    ["soil:VCC","esp:3V3"],
+    ["soil:GND","esp:GND"],
+    ["soil:SIG","esp:34"],
+    ["relay:IN","esp:26"],
+    ["relay:VCC","esp:5V"],
+    ["relay:GND","esp:GND"]
+  ]
+}
